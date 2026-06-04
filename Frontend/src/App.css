@@ -1,0 +1,25 @@
+.container { max-width: 1000px; margin: 0 auto; padding: 2rem 1rem; }
+h1 { text-align: center; color: #1a73e8; margin-bottom: 2rem; font-size: 2rem; }
+.form-card { background: white; border-radius: 12px; padding: 1.5rem; margin-bottom: 2rem; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+.form-card h2 { margin-bottom: 1rem; color: #333; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
+.form-group { display: flex; flex-direction: column; }
+.form-group label { font-size: 0.85rem; font-weight: 600; color: #555; margin-bottom: 0.25rem; }
+.form-group input, .form-group select, .form-group textarea { padding: 0.6rem; border: 1px solid #ddd; border-radius: 6px; font-size: 0.95rem; }
+.form-group textarea { resize: vertical; min-height: 80px; }
+.btn { padding: 0.6rem 1.5rem; border: none; border-radius: 6px; font-size: 0.95rem; cursor: pointer; font-weight: 600; }
+.btn-primary { background: #1a73e8; color: white; }
+.btn-primary:hover { background: #1557b0; }
+.btn-success { background: #0f9d58; color: white; }
+.btn-danger { background: #d93025; color: white; }
+.btn-warning { background: #f9ab00; color: #1a1a1a; }
+.btn-sm { padding: 0.35rem 0.75rem; font-size: 0.8rem; }
+.table-card { background: white; border-radius: 12px; padding: 1.5rem; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 0.75rem 0.5rem; border-bottom: 1px solid #eee; font-size: 0.9rem; }
+th { color: #555; font-weight: 600; }
+.status-pending { color: #f9ab00; font-weight: 600; }
+.status-approved { color: #0f9d58; font-weight: 600; }
+.status-rejected { color: #d93025; font-weight: 600; }
+.actions { display: flex; gap: 0.4rem; }
+.empty { text-align: center; color: #999; padding: 2rem; }

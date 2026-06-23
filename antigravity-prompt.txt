@@ -1,0 +1,121 @@
+Build a **Study AI Assistant** web app with a premium, glassmorphism UI. Use a dark gradient background (deep navy → purple) with frosted glass cards, subtle neon glow effects, and smooth Framer Motion micro-animations throughout.
+
+---
+
+## 🎯 UNIQUE FEATURE — "AI Study Twin"
+
+The app creates a **digital twin of the user's knowledge** that evolves as they study.
+
+**How it works:**
+- When a user studies a topic, quizzes themselves, or asks the AI questions, the twin maps their knowledge onto a concept graph
+- The twin visualizes: "What you know" (green nodes), "What's shaky" (yellow), "What you don't know" (red)
+- **"Quiz Your Twin"** mode: The AI answers questions *as if it were the user* — if the twin answers wrong, that's a weak spot
+- Daily "Twin Update" notification: "Your twin learned 3 new topics today. Weakest area: Thermodynamics."
+- Exam prep mode: Upload syllabus → twin predicts your likely score & generates a personalized study plan to fill gaps
+
+*No other study app has a live knowledge twin that evolves with you.*
+
+---
+
+## 📱 PAGES & FEATURES
+
+### 1. Dashboard
+- Welcome back + study streak (🔥 fire emoji for streaks)
+- Today's stats: sessions completed, hours studied, cards reviewed
+- Upcoming deadline countdown cards (red = due today, yellow = this week, green = next week)
+- Quick actions: "Study Twin", "Start Timer", "Ask AI", "Review Flashcards"
+- Recent activity timeline
+- Weekly focus graph (bar chart)
+
+### 2. AI Study Assistant (Chat)
+- Full chat interface with AI avatar, typing indicator, suggested question chips
+- Supports: explain concepts, generate practice problems, summarize text, create mnemonics
+- Syntax-highlighted code blocks (Prism.js), LaTeX math rendering (KaTeX)
+- Chat history per session with search
+- "Save to Notes" button on any response
+- Conversation branching — revisit and continue from any point
+
+### 3. AI Study Twin (The Unique Feature)
+- **Knowledge Graph View** — interactive nodemap of topics (green/yellow/red)
+- **Twin Dashboard** — overall mastery %, topics covered, predicted exam score
+- **Quiz Your Twin** — ask questions, see what your twin "knows"
+- **Weakness Detector** — auto-generated list of top 5 concepts to review
+- **Study Plan Generator** — "Your exam is in 14 days. Here's your personalized plan."
+- **Twin Evolution Timeline** — watch your twin grow over the semester
+
+### 4. Flashcards
+- Create decks by subject with color-coded tags
+- Rich text cards (bold, bullet, code, images)
+- Quiz mode: 3D flip animation, swipe left/right (know/don't know)
+- Spaced repetition (SM-2 algorithm)
+- Deck stats: cards studied, accuracy, next review
+- Import from AI chat or summarizer with one click
+
+### 5. Smart Summarizer
+- Paste text or upload PDF/DOCX/TXT
+- AI extracts: bullet summary, key takeaways, 5 study questions, vocabulary list
+- "Generate Flashcards from Summary" one-click
+- "Send to Study Twin" — updates your knowledge graph
+- Save to Notes with auto-tagging
+
+### 6. Pomodoro Timer
+- 25/5/15 presets with circular SVG progress ring + smooth animation
+- Session counter + total focus time today/this week
+- Ambient sound: Rain, Cafe, White Noise, Lo-Fi (toggle)
+- Auto-start breaks, break suggestions ("Stretch! Your twin is waiting.")
+- Distraction-free mode: fullscreen timer, no notifications
+
+### 7. Notes & Knowledge Base
+- Rich text editor (TipTap or Quill) with markdown shortcuts
+- Organized by subject folders
+- Full-text search + tag filter
+- Auto-save, version history
+- Export to PDF
+
+### 8. Leaderboard & Streaks
+- Daily/weekly focus time leaderboard (opt-in)
+- Streak tracking, achievements ("1000 cards reviewed", "7-day streak", "Twin Level 5")
+- Share your twin's progress card
+
+---
+
+## 🛠 TECH STACK
+
+- **Frontend:** React + Vite + Tailwind CSS + Framer Motion
+- **Auth:** Firebase Auth (Google + email/password)
+- **Database:** Firestore
+- **File Storage:** Firebase Storage
+- **AI:** Gemini API (chat, summarization, flashcard generation, twin updates)
+- **Charts:** Recharts (dashboard graphs, twin knowledge graph)
+- **PDF Upload:** react-pdf / pdf.js
+- **Deploy:** Vercel
+
+---
+
+## 🎨 UI/UX REQUIREMENTS
+
+- Dark theme with purple-navy gradient background
+- Glassmorphism cards (backdrop-filter: blur, subtle borders)
+- Neon accent glow on interactive elements (buttons, active states)
+- Smooth page transitions (Framer Motion AnimatePresence)
+- Hover scale effects on cards, press feedback on buttons
+- Custom scrollbar (thin, purple)
+- Mobile-responsive: stack layout on small screens, sidebar nav collapses to bottom tab bar
+- Loading skeletons, empty states, error states for every page
+- Toast notifications for actions (saved, created, error)
+
+---
+
+## 🔐 AUTH & ONBOARDING
+
+- Landing page with animated hero + "Get Started" / "Sign In"
+- Google OAuth or email signup
+- Onboarding wizard:
+  1. "What's your name?"
+  2. "Select your subjects"
+  3. "When are your exams?" (calendar picker)
+  4. "Your Study Twin is being created..." (animated loading → dashboard)
+
+---
+
+Make the app feel like a premium productivity tool — the kind students *want* to open every day. Every interaction should feel smooth, responsive, and visually satisfying.

@@ -9,6 +9,7 @@ namespace LeaveManagement.Controllers;
 [Route("api/[controller]")]
 public class EmployeesController : ControllerBase
 {
+    
     private readonly AppDbContext _db;
     public EmployeesController(AppDbContext db) => _db = db;
 

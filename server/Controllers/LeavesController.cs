@@ -13,6 +13,7 @@ public class LeavesController : ControllerBase
     public LeavesController(AppDbContext db) => _db = db;
 
     [HttpGet]
+    
     public async Task<ActionResult<List<Leave>>> GetAll()
     {
         return await _db.Leaves
